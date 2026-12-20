@@ -27,7 +27,7 @@ module priority_encoder_4x2(y,en,i);
     
   end
     else begin
-      y = 2'b00; // Encoder disabled
+      y = 2'bxx; // Encoder disabled
     end
   end
 endmodule
