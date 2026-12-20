@@ -22,7 +22,7 @@ module priority_encoder_8x3(y, en, i);
       endcase
     end
     else begin // Encoder Disabled
-      y = 3'b000;
+      y = 3'bxxx;
     end
   end
 
