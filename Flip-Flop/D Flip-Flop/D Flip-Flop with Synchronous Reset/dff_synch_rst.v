@@ -1,4 +1,5 @@
 // VERILOG CODE FOR D FLIP-FLOP WITH SYNCHRONOUS ACTIVE LOW RESET AND ACTIVE HIGH SET
+`timescale 1ns/1ps
 module d_ff_sync_rst(q,d,clk,rst,set);
 
   input d,clk,rst,set;
