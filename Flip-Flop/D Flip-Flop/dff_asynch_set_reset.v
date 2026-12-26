@@ -1,5 +1,5 @@
 // BEHAVIOURAL CODE FOR POSITVE EDGE TRIGGERED D- FLIP FLOP USING ASYNCHRONOUS ACTIVE LOW RESET AND ACTIVE HIGH SET
-
+`timescale 1ns / 1ps
 module dff_asynch_bh(q,d,clk,rst,set);
   input d,clk,rst,set;
   output reg q;
